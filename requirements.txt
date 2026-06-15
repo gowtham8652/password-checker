@@ -1,0 +1,9 @@
+# Python Password Strength Checker Dependencies
+# No external dependencies required - uses only Python standard library
+# Tkinter is included with Python by default
+
+# Python version requirement
+# python>=3.6
+
+# Optional: For building standalone executable
+# pyinstaller>=5.0
